@@ -1,0 +1,22 @@
+{
+  "name": "Leaf Auditor",
+  "id": "1615755137371012907",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "documentAccess": "dynamic-page",
+  "editorType": [
+    "figma"
+  ],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://api.figma.com"
+    ],
+    "devAllowedDomains": [
+      "http://localhost:7579"
+    ],
+    "reasoning": "Allow localhost only during development to send small debug logs for this plugin while testing."
+  }
+}
